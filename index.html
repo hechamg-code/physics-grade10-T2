@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدرسة المعارف الحلقة الثالثة بنين | الفيزياء التفاعلية — الصف العاشر</title>
+  <meta name="description" content="منصة تعليمية تفاعلية حديثة لمادة الفيزياء للصف العاشر في الإمارات العربية المتحدة — القوى، قوانين نيوتن، واستخدام قوانين نيوتن — مدرسة المعارف الحلقة الثالثة بنين." />
+  <meta name="author" content="أ. هشام غنوم — مدرسة المعارف الحلقة الثالثة بنين" />
+
+  <!-- Security Headers (Client-Side Defense in Depth) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self'; connect-src 'self' https://api.counterapi.dev; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- Arabic Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="top-bar">
+        <a href="#top" class="brand" aria-label="العودة إلى الرئيسية">
+          <div class="logo-frame">
+            <img src="assets/logo.jpg" alt="شعار مدرسة المعارف الحلقة الثالثة بنين" />
+          </div>
+          <div class="brand-text">
+            <div class="school-name">مدرسة المعارف الحلقة الثالثة بنين</div>
+            <p class="school-sub">Al Ma'arif Boys School Cycle 3 • فيزياء الصف العاشر (الإمارات)</p>
+          </div>
+        </a>
+
+        <!-- 3D Hologram Slogan -->
+        <div class="holo-stage" aria-label="شعار المدرسة: بالميثاق نبلغ الآفاق">
+          <div class="holo-badge">
+            <span class="holo-dot" aria-hidden="true"></span>
+            <span class="holo-text">بالميثاق نبلغ الآفاق</span>
+            <span class="holo-dot" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <div class="visitor-pill" title="عدد زوار الموقع">
+            <span aria-hidden="true">👁️</span>
+            <span>الزوار:</span>
+            <strong id="visitorCount" class="ltr">—</strong>
+          </div>
+          <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="تبديل المظهر">☀️ فاتح</button>
+        </div>
+      </div>
+
+      <nav class="nav-bar" aria-label="التنقل الرئيسي">
+        <a href="#overview" class="nav-link active">الرئيسية</a>
+        <a href="#lesson-1" class="nav-link">1- القوى</a>
+        <a href="#lesson-2" class="nav-link">2- قوانين نيوتن</a>
+        <a href="#lesson-3" class="nav-link">3- استخدام قوانين نيوتن</a>
+        <a href="#glossary" class="nav-link">بنك المصطلحات</a>
+        <a href="#question-bank" class="nav-link">بنك الأسئلة</a>
+        <a href="#quizzes" class="nav-link">اختبر نفسك والشهادات</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ================= HERO ================= -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">🇦🇪 منهاج دولة الإمارات العربية المتحدة • الصف العاشر • الفيزياء</div>
+            <h1 class="hero-title">
+              رحلة تفاعلية في عالم <span class="gradient-text">القوى وقوانين نيوتن</span>
+            </h1>
+            <p class="hero-lead">
+              منصة تعليمية حديثة ومبنية على مصادر علمية أكاديمية معتمدة، تضم محاكيات وتجارب افتراضية حيّة، ربطاً عملياً بالحياة والرياضيات، بنك مصطلحات، بنك أسئلة، واختبارات إلكترونية مع شهادات إنجاز موثقة.
+            </p>
+            <div class="hero-big-idea">
+              <strong>الفكرة الرئيسة للوحدة:</strong>
+              يمكن استخدام قوانين نيوتن للحركة لوصف العلاقة بين القوة والكتلة والتسارع، والتنبؤ بحركة الأجسام والتصادمات.
+            </div>
+            <div class="hero-cta">
+              <a href="#lesson-1" class="btn btn-primary">🚀 ابدأ التعلم التفاعلي</a>
+              <a href="#quizzes" class="btn btn-cyan">🎓 اختبر نفسك واحصل على شهادة</a>
+              <a href="#glossary" class="btn btn-secondary">📚 بنك المصطلحات</a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <div style="display:flex;align-items:center;gap:0.9rem;">
+              <div class="logo-frame" style="width:72px;height:72px;">
+                <img src="assets/logo.jpg" alt="شعار مدرسة المعارف" />
+              </div>
+              <div>
+                <div style="font-weight:900;font-size:1.15rem;color:var(--gold-light);">مدرسة المعارف الحلقة الثالثة بنين</div>
+                <div style="font-size:0.86rem;color:var(--cyan);font-weight:800;">« بالميثاق نبلغ الآفاق »</div>
+              </div>
+            </div>
+
+            <div class="credits-card">
+              <div class="credit-row">
+                <span class="credit-label">👨‍🏫 مدرس المادة</span>
+                <span class="credit-value">أ. هشام غنوم</span>
+              </div>
+              <div class="credit-row">
+                <span class="credit-label">🏫 مديرة المدرسة</span>
+                <span class="credit-value">أ. نوال جمعة</span>
+              </div>
+            </div>
+
+            <div class="stats-strip">
+              <div class="stat-box">
+                <div class="stat-num">7</div>
+                <div class="stat-label">محاكيات تفاعلية</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num">28+</div>
+                <div class="stat-label">مصطلح علمي</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num">60</div>
+                <div class="stat-label">سؤالاً وتدريباً</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Progress Tracker -->
+        <div class="progress-banner">
+          <div>
+            <strong>📊 تقدمك في الوحدة:</strong>
+            <span id="progressLabel" style="color:var(--cyan);font-weight:800;margin-right:0.4rem;">0 / 3 دروس مجتازة (0%)</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <span class="security-badge">🛡️ موقع محمي ومُراجع علمياً</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OVERVIEW CARDS ================= -->
+    <section id="overview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-badge">خريطة الوحدة</div>
+            <h2 class="section-title">أقسام الدروس الثلاثة</h2>
+            <p class="section-subtitle">مقسّمة بدقة وفق ملفات أهداف الدروس ونواتج التعلم المعتمدة في دولة الإمارات العربية المتحدة.</p>
+          </div>
+        </div>
+
+        <div class="units-grid">
+          <a href="#lesson-1" class="unit-card">
+            <div class="unit-num">1</div>
+            <h3>القوى</h3>
+            <p>استكشاف أنواع القوى، عناصر متجه القوة، مخطط الجسم الحر، القوة المحصلة، الاحتكاك السكوني والحركي، والوزن.</p>
+            <div class="unit-meta">
+              <span class="chip chip-cyan">5 نواتج تعلم</span>
+              <span class="chip chip-gold">3 محاكيات</span>
+            </div>
+          </a>
+
+          <a href="#lesson-2" class="unit-card">
+            <div class="unit-num">2</div>
+            <h3>قوانين نيوتن</h3>
+            <p>القصور الذاتي والكتلة، تحليل بيانات القانون الثاني (<span class="ltr">F = ma</span>)، وزوج الفعل ورد الفعل في المركبات والطائرات.</p>
+            <div class="unit-meta">
+              <span class="chip chip-cyan">3 نواتج تعلم</span>
+              <span class="chip chip-gold">مسجل بيانات حي</span>
+            </div>
+          </a>
+
+          <a href="#lesson-3" class="unit-card">
+            <div class="unit-num">3</div>
+            <h3>استخدام قوانين نيوتن</h3>
+            <p>تقنيات السلامة، قوة السحب والسرعة الحدية، السقوط الحر في الإمارات، الحركة الدائرية، والزخم وحفظه في التصادمات.</p>
+            <div class="unit-meta">
+              <span class="chip chip-cyan">6 نواتج تعلم</span>
+              <span class="chip chip-gold">3 محاكيات</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LESSON 1: FORCES ================= -->
+    <section id="lesson-1" class="section">
+      <div class="container">
+        <div class="lesson-panel">
+          <div class="section-badge">القسم الأول</div>
+          <h2 class="section-title">1- القوى</h2>
+          <p class="section-subtitle">الهدف العام: يستكشف أنواع القوى وخصائصها لفهم أن كتلة الجسم تؤثر في القوى المؤثرة فيه.</p>
+
+          <div class="outcomes-list">
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.01.014</span><div>يحدد عناصر متجه القوة الأربعة (المقدار، الاتجاه، نقطة التأثير، خط العمل) ويميز أنواع القوى.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.007</span><div>يرسم مخطط الجسم الحر لجسم، ويحسب القوة المحصلة المؤثرة فيه، ويوضح حركته.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.005</span><div>يستقصي علاقة قوة الاحتكاك بالقوة العمودية وطبيعة السطحين ويفسر نقصانها عند بدء الحركة.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.006</span><div>يطور وسائل تقلل الآثار السلبية للاحتكاك وأخرى توظف الاحتكاك وتستفيد منه.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.015</span><div>يصف وزن الجسم على أنه قوة جذب الأرض له مفسراً تغير مقداره من نقطة لأخرى على سطح الأرض.</div></div>
+          </div>
+
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-tab="l1-sim">🧪 الشرح والمحاكاة التفاعلية</button>
+            <button type="button" class="tab-btn" data-tab="l1-exp">🔬 تجارب تفاعلية إضافية</button>
+            <button type="button" class="tab-btn" data-tab="l1-life">🌍 الربط بالحياة</button>
+            <button type="button" class="tab-btn" data-tab="l1-math">📐 الربط بالرياضيات</button>
+          </div>
+
+          <!-- Tab 1: Explanation + Force Vector Sim -->
+          <div class="tab-content active" data-tab-panel="l1-sim">
+            <div class="content-grid-2" style="margin-bottom:1.1rem;">
+              <div class="info-card">
+                <h4>عناصر متجه القوة وأنواع القوى</h4>
+                <ul>
+                  <li><strong>المقدار:</strong> قيمة القوة وتُقاس بالنيوتن (<span class="ltr">N</span>).</li>
+                  <li><strong>الاتجاه:</strong> الزاوية أو الجهة التي تشير إليها القوة.</li>
+                  <li><strong>نقطة التأثير:</strong> النقطة المحددة التي تُطبَّق فيها القوة على الجسم.</li>
+                  <li><strong>خط العمل:</strong> الخط المستقيم الذي يمر بنقطة التأثير في اتجاه القوة.</li>
+                </ul>
+                <p style="margin-top:0.5rem;">تنقسم القوى إلى <strong>قوى تلامس</strong> (احتكاك، شد، عمودية، دفع) و<strong>قوى مجال</strong> (جاذبية، كهربائية، مغناطيسية).</p>
+              </div>
+              <div class="info-card">
+                <h4>مخطط الجسم الحر والقوة المحصلة</h4>
+                <p>نرسم الجسم كنقطة ونمثّل جميع القوى الخارجية المؤثرة فيه بأسهم. القوة المحصلة هي المجموع الاتجاهي:</p>
+                <div class="formula-box">
+                  <span class="eq-group">
+                    <span class="vec">F</span><sub>net</sub> = &Sigma;<span class="vec">F</span> = (&Sigma;F<sub>x</sub> , &Sigma;F<sub>y</sub>)
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    |<span class="vec">F</span><sub>net</sub>| =
+                    <span class="sqrt"><span class="sqrt-sign">&radic;</span><span class="sqrt-body">(F<sub>x</sub>)<sup>2</sup> + (F<sub>y</sub>)<sup>2</sup></span></span>
+                  </span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">F&#x20D7;<sub>net</sub></span> القوة المحصلة (N) •
+                  <span class="sym">&Sigma;F<sub>x</sub></span> مجموع المركبات الأفقية (N) •
+                  <span class="sym">&Sigma;F<sub>y</sub></span> مجموع المركبات الرأسية (N).
+                </div>
+                <p>إذا كانت <span class="math-inline">&Sigma;<span class="vec">F</span> = 0</span> فالجسم في حالة <strong>اتزان</strong> (ساكن أو متحرك بسرعة متجهة ثابتة في خط مستقيم).</p>
+              </div>
+            </div>
+
+            <h4 style="margin:0 0 0.65rem;color:var(--cyan);">🎮 مختبر متجه القوة ومخطط الجسم الحر والقوة المحصلة</h4>
+            <div class="sim-wrapper">
+              <div class="sim-canvas-wrap">
+                <canvas id="simForcesCanvas" width="640" height="360"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>مقدار القوة F₁ <span id="f1MagVal">50 N</span></label>
+                  <input type="range" id="f1Mag" min="0" max="80" value="50" />
+                </div>
+                <div class="control-group">
+                  <label>زاوية القوة F₁ <span id="f1AngVal">0°</span></label>
+                  <input type="range" id="f1Ang" min="0" max="360" value="0" />
+                </div>
+                <div class="control-group">
+                  <label>مقدار القوة F₂ <span id="f2MagVal">30 N</span></label>
+                  <input type="range" id="f2Mag" min="0" max="80" value="30" />
+                </div>
+                <div class="control-group">
+                  <label>زاوية القوة F₂ <span id="f2AngVal">90°</span></label>
+                  <input type="range" id="f2Ang" min="0" max="360" value="90" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">القوة المحصلة Fnet</span><span class="readout-value" id="fnetVal">58.3 N</span></div>
+                  <div class="readout"><span class="readout-label">اتجاه المحصلة θ</span><span class="readout-value" id="fnetAngVal">31.0°</span></div>
+                  <div class="readout"><span class="readout-label">المركبة الأفقية ΣFx</span><span class="readout-value" id="fnetXVal">50.0 N</span></div>
+                  <div class="readout"><span class="readout-label">المركبة الرأسية ΣFy</span><span class="readout-value" id="fnetYVal">30.0 N</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Friction & Weight Interactive Labs -->
+          <div class="tab-content" data-tab-panel="l1-exp">
+            <h4 style="margin:0 0 0.65rem;color:var(--amber);">🧪 تجربة 1: الاحتكاك السكوني مقابل الاحتكاك الحركي</h4>
+            <p style="color:var(--text-muted);margin-top:0;">زِد القوة المطبّقة تدريجياً ولاحظ اللحظة التي يتجاوز فيها الدفع أقصى احتكاك سكوني (<span class="math-inline">f<sub>s,max</sub> = &mu;<sub>s</sub> &middot; F<sub>N</sub></span>) فينخفض الاحتكاك فوراً إلى الاحتكاك الحركي (<span class="math-inline">f<sub>k</sub> = &mu;<sub>k</sub> &middot; F<sub>N</sub></span>)!</p>
+            <div class="sim-wrapper" style="margin-bottom:1.5rem;">
+              <div class="sim-canvas-wrap">
+                <canvas id="simFrictionCanvas" width="640" height="300"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>طبيعة السطحين</label>
+                  <select id="fricSurface">
+                    <option value="wood">خشب على خشب (μs=0.45, μk=0.30)</option>
+                    <option value="asphalt">مطاط على أسفلت جاف (μs=0.85, μk=0.65)</option>
+                    <option value="lube">معدن مشحّم (μs=0.18, μk=0.10)</option>
+                    <option value="ice">فولاذ على جليد (μs=0.10, μk=0.05)</option>
+                  </select>
+                </div>
+                <div class="control-group">
+                  <label>كتلة الصندوق <span id="fricMassVal">10 kg</span></label>
+                  <input type="range" id="fricMass" min="2" max="25" value="10" />
+                </div>
+                <div class="control-group">
+                  <label>القوة الأفقية المطبّقة Fapp <span id="fricAppVal">25 N</span></label>
+                  <input type="range" id="fricApp" min="0" max="220" value="25" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">القوة العمودية FN</span><span class="readout-value" id="fricFnVal">97.9 N</span></div>
+                  <div class="readout"><span class="readout-label">أقصى سكوني fs,max</span><span class="readout-value" id="fricFsMaxVal">44.1 N</span></div>
+                  <div class="readout"><span class="readout-label">الاحتكاك الحركي fk</span><span class="readout-value" id="fricFkVal">29.4 N</span></div>
+                  <div class="readout"><span class="readout-label">حالة الجسم</span><span class="readout-value" id="fricStateVal" style="font-size:0.78rem;">ساكن</span></div>
+                </div>
+                <button type="button" id="fricResetBtn" class="btn btn-secondary btn-sm">🔄 إعادة الضبط</button>
+              </div>
+            </div>
+
+            <h4 style="margin:0 0 0.65rem;color:var(--emerald);">⚖️ تجربة 2: مستكشف الوزن وتغير الجاذبية (<span class="ltr">W = m·g</span>)</h4>
+            <div class="sim-wrapper">
+              <div class="sim-canvas-wrap">
+                <canvas id="simWeightCanvas" width="520" height="270"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>اختر الموقع للمقارنة مع الإمارات</label>
+                  <select id="weightLoc">
+                    <option value="pole">القطب الشمالي (9.83 m/s²)</option>
+                    <option value="equator">خط الاستواء (9.78 m/s²)</option>
+                    <option value="everest">قمة جبل إفرست (9.77 m/s²)</option>
+                    <option value="moon">سطح القمر (1.62 m/s²)</option>
+                    <option value="mars">كوكب المريخ (3.72 m/s²)</option>
+                    <option value="uae">الإمارات العربية المتحدة (9.79 m/s²)</option>
+                  </select>
+                </div>
+                <div class="control-group">
+                  <label>كتلة الجسم (ثابتة!) <span id="weightMassVal">60 kg</span></label>
+                  <input type="range" id="weightMass" min="10" max="100" value="60" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">شدة الجاذبية g</span><span class="readout-value" id="weightGVal">9.83 m/s²</span></div>
+                  <div class="readout"><span class="readout-label">الوزن في الموقع</span><span class="readout-value" id="weightHereVal">589.8 N</span></div>
+                  <div class="readout" style="grid-column:1/-1;"><span class="readout-label">الوزن في الإمارات (g = 9.79 m/s²)</span><span class="readout-value" id="weightUaeVal">587.4 N</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Real-Life -->
+          <div class="tab-content" data-tab-panel="l1-life">
+            <div class="content-grid-3">
+              <div class="info-card life-card">
+                <h4>🚗 إطارات السيارات في طرق الإمارات</h4>
+                <p>تعتمد السيارات على قوة الاحتكاك السكوني بين نقوش الإطار والأسفلت لتسارع السيارة أو انعطافها بأمان؛ وتقل قدرة التماسك على الطرق المبللة أو الرملية في الصحراء.</p>
+              </div>
+              <div class="info-card life-card">
+                <h4>🛢️ تقليل الاحتكاك بالتزييت والعجلات</h4>
+                <p>تُستخدم زيوت المحركات وكرات التدحرج (<span class="ltr">Bearings</span>) لتقليل الاحتكاك، مما يخفض استهلاك الوقود ويمنع تآكل الأجزاء المعدنية.</p>
+              </div>
+              <div class="info-card life-card">
+                <h4>🌍 تغيّر الوزن على سطح الأرض</h4>
+                <p>لأن الأرض مفلطحة عند القطبين وممتدة عند الاستواء، يقل <span class="ltr">g</span> قليلاً كلما اقتربنا من الاستواء أو ارتفعنا عن سطح البحر (قمة جبل جيس مقارنة بساحل أبوظبي).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: Math Connection -->
+          <div class="tab-content" data-tab-panel="l1-math">
+            <div class="content-grid-2">
+              <div class="info-card math-card">
+                <h4>تحليل المتجهات وحساب المثلثات</h4>
+                <div class="formula-box">
+                  <span class="eq-group">F<sub>x</sub> = F &middot; cos(&theta;)</span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">F<sub>y</sub> = F &middot; sin(&theta;)</span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    &theta; = tan<sup>&minus;1</sup>
+                    <span class="eq-group">( <span class="frac"><span class="num">F<sub>y</sub></span><span class="den">F<sub>x</sub></span></span> )</span>
+                  </span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">F</span> مقدار القوة (N) •
+                  <span class="sym">&theta;</span> الزاوية مع المحور الأفقي الموجب (&deg;) •
+                  <span class="sym">F<sub>x</sub></span> المركبة الأفقية (N) •
+                  <span class="sym">F<sub>y</sub></span> المركبة الرأسية (N).
+                </div>
+                <p>تُجمع القوى جبرياً فقط إذا كانت على نفس خط العمل، وعندما تكون مائلة نستخدم الدوال المثلثية لتحليلها إلى مركبات أفقية ورأسية.</p>
+              </div>
+              <div class="info-card math-card">
+                <h4>النسبة والتناسب الخطي المباشر</h4>
+                <div class="formula-box">
+                  <span class="eq-group">f<sub>k</sub> = &mu;<sub>k</sub> &middot; F<sub>N</sub></span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    &mu;<sub>k</sub> = <span class="frac"><span class="num">f<sub>k</sub></span><span class="den">F<sub>N</sub></span></span>
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">W = m &middot; g</span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">f<sub>k</sub></span> قوة الاحتكاك الحركي (N) •
+                  <span class="sym">&mu;<sub>k</sub></span> معامل الاحتكاك الحركي (بلا وحدة) •
+                  <span class="sym">F<sub>N</sub></span> القوة العمودية (N) •
+                  <span class="sym">W</span> الوزن (N) •
+                  <span class="sym">m</span> الكتلة (kg) •
+                  <span class="sym">g</span> شدة الجاذبية (m/s²).
+                </div>
+                <p>العلاقة بين <span class="math-inline">f<sub>k</sub></span> و<span class="math-inline">F<sub>N</sub></span> معادلة خط مستقيم يمر بنقطة الأصل ميله يساوي <span class="math-inline">&mu;<sub>k</sub></span>. وبالمثل العلاقة بين الوزن <span class="math-inline">W</span> والكتلة <span class="math-inline">m</span> ميلها يساوي <span class="math-inline">g</span>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LESSON 2: NEWTON'S LAWS ================= -->
+    <section id="lesson-2" class="section">
+      <div class="container">
+        <div class="lesson-panel">
+          <div class="section-badge">القسم الثاني</div>
+          <h2 class="section-title">2- قوانين نيوتن للحركة</h2>
+          <p class="section-subtitle">الهدف العام: يستكشف قوانين نيوتن للحركة لفهم كيف توضح هذه القوى تأثيرها في حركة السيارات.</p>
+
+          <div class="outcomes-list">
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.001</span><div>يصمم ويبني نموذجاً لشرح القانون الأول لنيوتن وتطبيقاته رابطاً القصور الذاتي بكتلة الجسم القصورية.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.002</span><div>يحلل بيانات مسجلات البيانات الرقمية ليعبر عن القانون الثاني لنيوتن بالمعادلة (<span class="ltr">Fnet = ma</span>).</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.003</span><div>يصمم ويبني نموذجاً لنظام كسفينة أو طائرة يعمل بقانون الفعل ورد الفعل (القانون الثالث لنيوتن).</div></div>
+          </div>
+
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-tab="l2-sim">🧪 الشرح ومختبر مسجل البيانات</button>
+            <button type="button" class="tab-btn" data-tab="l2-exp">🔬 نماذج وتجارب عملية</button>
+            <button type="button" class="tab-btn" data-tab="l2-life">🌍 الربط بالحياة</button>
+            <button type="button" class="tab-btn" data-tab="l2-math">📐 الربط بالرياضيات</button>
+          </div>
+
+          <div class="tab-content active" data-tab-panel="l2-sim">
+            <div class="content-grid-3" style="margin-bottom:1.1rem;">
+              <div class="info-card">
+                <h4>القانون الأول (القصور الذاتي)</h4>
+                <div class="formula-box">
+                  <span class="eq-group">&Sigma;<span class="vec">F</span> = 0 &nbsp;&hArr;&nbsp; <span class="vec">v</span> = const &nbsp;(<span class="vec">a</span> = 0)</span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">&Sigma;F&#x20D7;</span> محصلة القوى الخارجية (N) •
+                  <span class="sym">v&#x20D7;</span> السرعة المتجهة (m/s) •
+                  <span class="sym">a&#x20D7;</span> التسارع (m/s²).
+                </div>
+                <p>يميل الجسم للحفاظ على حالته الحركية. كلما كبرت كتلته القصورية زاد قصوره الذاتي.</p>
+              </div>
+              <div class="info-card">
+                <h4>القانون الثاني (التسارع والقوة)</h4>
+                <div class="formula-box">
+                  <span class="eq-group"><span class="vec">F</span><sub>net</sub> = m &middot; <span class="vec">a</span></span>
+                  <span class="eq-sep">&rArr;</span>
+                  <span class="eq-group">
+                    <span class="vec">a</span> = <span class="frac"><span class="num"><span class="vec">F</span><sub>net</sub></span><span class="den">m</span></span>
+                  </span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">F&#x20D7;<sub>net</sub></span> القوة المحصلة (N) •
+                  <span class="sym">m</span> الكتلة (kg) •
+                  <span class="sym">a&#x20D7;</span> التسارع (m/s²).
+                </div>
+                <p>يتناسب التسارع طردياً مع القوة المحصلة وعكسياً مع الكتلة، ويكون في اتجاه المحصلة.</p>
+              </div>
+              <div class="info-card">
+                <h4>القانون الثالث (الفعل ورد الفعل)</h4>
+                <div class="formula-box">
+                  <span class="eq-group"><span class="vec">F</span><sub>A&rarr;B</sub> = &minus;<span class="vec">F</span><sub>B&rarr;A</sub></span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">F&#x20D7;<sub>A&rarr;B</sub></span> قوة الجسم A على B (فعل) •
+                  <span class="sym">F&#x20D7;<sub>B&rarr;A</sub></span> قوة الجسم B على A (رد فعل).
+                </div>
+                <p>القوى تأتي دوماً في أزواج متساوية مقداراً متعاكسة اتجاهاً على جسمين مختلفين.</p>
+              </div>
+            </div>
+
+            <h4 style="margin:0 0 0.65rem;color:var(--cyan);">📊 مختبر القانون الثاني لنيوتن (مسجل البيانات الرقمي)</h4>
+            <div class="sim-wrapper">
+              <div>
+                <div class="sim-canvas-wrap">
+                  <canvas id="simNewton2Canvas" width="640" height="300"></canvas>
+                </div>
+                <div class="data-table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr><th>الزمن t (s)</th><th>السرعة v (m/s)</th><th>التسارع a (m/s²)</th><th>القوة Fnet (N)</th></tr>
+                    </thead>
+                    <tbody id="n2LogBody">
+                      <tr><td colspan="4" style="color:var(--text-dim);">اضغط «تشغيل المسجل» لتسجيل البيانات الزمنية.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>القوة المحصلة Fnet <span id="n2ForceVal">20 N</span></label>
+                  <input type="range" id="n2Force" min="5" max="80" value="20" />
+                </div>
+                <div class="control-group">
+                  <label>كتلة العربة m <span id="n2MassVal">5 kg</span></label>
+                  <input type="range" id="n2Mass" min="1" max="20" value="5" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">التسارع a = F/m</span><span class="readout-value" id="n2AccVal">4.00 m/s²</span></div>
+                  <div class="readout"><span class="readout-label">السرعة v</span><span class="readout-value" id="n2VelVal">0.00 m/s</span></div>
+                  <div class="readout" style="grid-column:1/-1;"><span class="readout-label">الزمن t</span><span class="readout-value" id="n2TimeVal">0.00 s</span></div>
+                </div>
+                <div class="sim-btn-row">
+                  <button type="button" id="n2StartBtn" class="btn btn-primary btn-sm">▶ تشغيل المسجل</button>
+                  <button type="button" id="n2ResetBtn" class="btn btn-secondary btn-sm">🔄 إعادة الضبط</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" data-tab-panel="l2-exp">
+            <div class="content-grid-2">
+              <div class="info-card exp-card">
+                <h4>🔬 نشاط 1: تجربة العملة المعدنية والبطاقة (القصور الذاتي)</h4>
+                <p>ضع بطاقة فوق كوب زجاجي وفوقها عملة معدنية. اسحب البطاقة أفقياً بسرعة؛ ستلاحظ سقوط العملة داخل الكوب لأنها حافظت على سكونها بفعل قصورها الذاتي بينما سُحبت البطاقة.</p>
+              </div>
+              <div class="info-card exp-card">
+                <h4>🚀 نشاط 2: نموذج القارب/الطائرة بالبالون (الفعل ورد الفعل)</h4>
+                <p>ثبّت بالوناً منفوخاً على أنبوب خفيف يمر بخيط مشدود أو فوق قارب فليني صغير. عند خروج الهواء للخلف (فعل)، ينطلق القارب أو البالون للأمام (رد فعل)!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" data-tab-panel="l2-life">
+            <div class="content-grid-3">
+              <div class="info-card life-card">
+                <h4>🦺 حزام الأمان في السيارات</h4>
+                <p>يمنع حزام الأمان اندفاع جسم الراكب للأمام بفعل القصور الذاتي عند الكبح المفاجئ على الطرق السريعة.</p>
+              </div>
+              <div class="info-card life-card">
+                <h4>✈️ طيران الإمارات والطائرات النفاثة</h4>
+                <p>تقوم المحركات النفاثة بضغط الهواء والغازات ودفعها بسرعة هائلة نحو الخلف، فتدفع الغازات الطائرة نحو الأمام وفق القانون الثالث.</p>
+              </div>
+              <div class="info-card life-card">
+                <h4>🏎️ تسارع السيارات الرياضية</h4>
+                <p>تُصنّع هياكل سيارات السباق من ألياف الكربون خفيفة الكتلة لزيادة التسارع (<span class="ltr">a = F/m</span>) لنفس قوة المحرك.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" data-tab-panel="l2-math">
+            <div class="content-grid-2">
+              <div class="info-card math-card">
+                <h4>ميل المستقيم في الرسم البياني</h4>
+                <div class="formula-box">
+                  <span class="eq-group">
+                    m = <span class="frac"><span class="num">&Delta;F<sub>net</sub></span><span class="den">&Delta;a</span></span>
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    a = <span class="frac"><span class="num">&Delta;v</span><span class="den">&Delta;t</span></span>
+                  </span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">m</span> الكتلة (ميل منحنى <span class="sym">F<sub>net</sub>&ndash;a</span>) •
+                  <span class="sym">&Delta;F<sub>net</sub></span> التغير في القوة المحصلة (N) •
+                  <span class="sym">&Delta;a</span> التغير في التسارع (m/s²) •
+                  <span class="sym">&Delta;v</span> التغير في السرعة (m/s) •
+                  <span class="sym">&Delta;t</span> الزمن المستغرق (s).
+                </div>
+                <p>تحويل بيانات مسجل البيانات الرقمي إلى منحنيات خطية يُمكّننا من إيجاد الكتلة والتسارع بدقة عبر حساب الميل.</p>
+              </div>
+              <div class="info-card math-card">
+                <h4>التناسب الطردي والعكسي</h4>
+                <div class="formula-box">
+                  <span class="eq-group">a &prop; F<sub>net</sub></span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    a &prop; <span class="frac"><span class="num">1</span><span class="den">m</span></span>
+                  </span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">&prop;</span> علامة التناسب •
+                  <span class="sym">a</span> التسارع (m/s²) •
+                  <span class="sym">F<sub>net</sub></span> القوة المحصلة (N) •
+                  <span class="sym">m</span> الكتلة (kg).
+                </div>
+                <p>عند ثبات <span class="math-inline">m</span> يتناسب <span class="math-inline">a</span> طردياً مع <span class="math-inline">F<sub>net</sub></span>، وعند ثبات <span class="math-inline">F<sub>net</sub></span> فإن مضاعفة الكتلة تخفض التسارع إلى النصف.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LESSON 3: USING NEWTON'S LAWS ================= -->
+    <section id="lesson-3" class="section">
+      <div class="container">
+        <div class="lesson-panel">
+          <div class="section-badge">القسم الثالث</div>
+          <h2 class="section-title">3- استخدام قوانين نيوتن</h2>
+          <p class="section-subtitle">الهدف العام: يستكشف التفاعلات بين القوة والتسارع والزخم لفهم كيفية وصف حركة السيارات والقطارات والتنبؤ بها.</p>
+
+          <div class="outcomes-list">
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.037</span><div>يشرح كيف تعمل تقنيات السلامة كماص الصدمات والوسادة الهوائية على تقليل الأضرار.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.077</span><div>يعرّف قوة السحب ويحدد تأثيرها على حركة الجسم الساقط.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.01.012</span><div>يطور نماذج رياضية للسقوط الحر ويقيس عجلة السقوط الحر في الإمارات (<span class="ltr">g ≈ 9.79 m/s²</span>).</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.01.022</span><div>يوضح الحركة الدائرية ويحدد مناط الإسناد المناسب لدراستها.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.033</span><div>يعرّف كمية الحركة الخطية (الزخم) ويعبّر عنها بمعادلة ويحسبها لأنظمة مختلفة.</div></div>
+            <div class="outcome-item"><span class="outcome-code">PHY.6.1.02.039</span><div>يستكشف قانون حفظ كمية الحركة في تدافع الأجسام أو تصادمها بفعل قوى داخلية.</div></div>
+          </div>
+
+          <div class="tabs">
+            <button type="button" class="tab-btn active" data-tab="l3-ff">🧪 السقوط الحر وقوة السحب</button>
+            <button type="button" class="tab-btn" data-tab="l3-mom">💥 الزخم والتصادمات</button>
+            <button type="button" class="tab-btn" data-tab="l3-circ">🌀 الحركة الدائرية والسلامة</button>
+            <button type="button" class="tab-btn" data-tab="l3-life-math">🌍📐 الحياة والرياضيات</button>
+          </div>
+
+          <!-- Tab 1: Free Fall & Drag -->
+          <div class="tab-content active" data-tab-panel="l3-ff">
+            <div class="sim-wrapper">
+              <div class="sim-canvas-wrap">
+                <canvas id="simFreeFallCanvas" width="600" height="330"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>الجسم الساقط</label>
+                  <select id="ffObject">
+                    <option value="ball">كرة حديدية (5 kg)</option>
+                    <option value="feather">ريشة طائر (0.01 kg)</option>
+                    <option value="parachute">مظلي (80 kg)</option>
+                  </select>
+                </div>
+                <div class="control-group">
+                  <label>بيئة السقوط</label>
+                  <select id="ffEnv">
+                    <option value="air">هواء (مع قوة السحب)</option>
+                    <option value="vacuum">فراغ مثالي (سقوط حر)</option>
+                  </select>
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">السرعة v</span><span class="readout-value" id="ffVelVal">0.00 m/s</span></div>
+                  <div class="readout"><span class="readout-label">الإزاحة y</span><span class="readout-value" id="ffPosVal">0.0 m</span></div>
+                  <div class="readout"><span class="readout-label">قوة السحب Fd</span><span class="readout-value" id="ffDragVal">0.00 N</span></div>
+                  <div class="readout"><span class="readout-label">التسارع a</span><span class="readout-value" id="ffAccVal">9.79 m/s²</span></div>
+                  <div class="readout" style="grid-column:1/-1;"><span class="readout-label">السرعة الحدية vt</span><span class="readout-value" id="ffVtVal">—</span></div>
+                </div>
+                <div class="sim-btn-row">
+                  <button type="button" id="ffStartBtn" class="btn btn-primary btn-sm">⬇ إسقاط الجسم</button>
+                  <button type="button" id="ffResetBtn" class="btn btn-secondary btn-sm">🔄 إعادة الضبط</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Momentum & Collisions -->
+          <div class="tab-content" data-tab-panel="l3-mom">
+            <div class="formula-box">
+              <span class="eq-group"><span class="vec">p</span> = m &middot; <span class="vec">v</span></span>
+              <span class="eq-sep">|</span>
+              <span class="eq-group">m<sub>1</sub><span class="vec">v</span><sub>1i</sub> + m<sub>2</sub><span class="vec">v</span><sub>2i</sub> = m<sub>1</sub><span class="vec">v</span><sub>1f</sub> + m<sub>2</sub><span class="vec">v</span><sub>2f</sub></span>
+            </div>
+            <div class="math-legend">
+              <strong>دلالات الرموز:</strong>
+              <span class="sym">p&#x20D7;</span> الزخم الخطي (kg&middot;m/s) •
+              <span class="sym">m<sub>1</sub>, m<sub>2</sub></span> كتل الجسمين (kg) •
+              <span class="sym">v&#x20D7;<sub>1i</sub>, v&#x20D7;<sub>2i</sub></span> السرعتان قبل التصادم (m/s) •
+              <span class="sym">v&#x20D7;<sub>1f</sub>, v&#x20D7;<sub>2f</sub></span> السرعتان بعد التصادم (m/s).
+            </div>
+            <div class="sim-wrapper">
+              <div class="sim-canvas-wrap">
+                <canvas id="simMomentumCanvas" width="640" height="290"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="control-group">
+                  <label>نوع التصادم</label>
+                  <select id="momType">
+                    <option value="inelastic">عديم المرونة (تلتصقان معاً)</option>
+                    <option value="elastic">مرن تماماً (ترتدان)</option>
+                  </select>
+                </div>
+                <div class="control-group">
+                  <label>كتلة العربة الأولى m₁ <span id="momM1Val">4 kg</span></label>
+                  <input type="range" id="momM1" min="1" max="10" value="4" />
+                </div>
+                <div class="control-group">
+                  <label>سرعة العربة الأولى v₁i <span id="momV1Val">5.0 m/s</span></label>
+                  <input type="range" id="momV1" min="1" max="10" step="0.5" value="5" />
+                </div>
+                <div class="control-group">
+                  <label>كتلة العربة الثانية m₂ <span id="momM2Val">4 kg</span></label>
+                  <input type="range" id="momM2" min="1" max="10" value="4" />
+                </div>
+                <div class="control-group">
+                  <label>سرعة العربة الثانية v₂i <span id="momV2Val">0.0 m/s</span></label>
+                  <input type="range" id="momV2" min="-5" max="5" step="0.5" value="0" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">الزخم قبل التصادم</span><span class="readout-value" id="momPBeforeVal">20.0 kg·m/s</span></div>
+                  <div class="readout"><span class="readout-label">الزخم بعد التصادم</span><span class="readout-value" id="momPAfterVal">20.0 kg·m/s</span></div>
+                  <div class="readout"><span class="readout-label">v₁ الحالية</span><span class="readout-value" id="momNowV1Val">5.00 m/s</span></div>
+                  <div class="readout"><span class="readout-label">v₂ الحالية</span><span class="readout-value" id="momNowV2Val">0.00 m/s</span></div>
+                </div>
+                <div class="sim-btn-row">
+                  <button type="button" id="momStartBtn" class="btn btn-primary btn-sm">▶ ابدأ التصادم</button>
+                  <button type="button" id="momResetBtn" class="btn btn-secondary btn-sm">🔄 إعادة الضبط</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Circular Motion & Safety -->
+          <div class="tab-content" data-tab-panel="l3-circ">
+            <div class="sim-wrapper" style="margin-bottom:1rem;">
+              <div class="sim-canvas-wrap">
+                <canvas id="simCircularCanvas" width="520" height="310"></canvas>
+              </div>
+              <div class="sim-controls">
+                <div class="info-card" style="padding:0.8rem;">
+                  <h4 style="margin:0 0 0.25rem;">مناط الإسناد في الحركة الدائرية</h4>
+                  <p style="margin:0;font-size:0.84rem;">لدراسة الحركة الدائرية بقوانين نيوتن نختار <strong>إطاراً قصورياً</strong> (ثابتاً بالنسبة للأرض/المركز) فتتضح القوة المركزية <span class="math-inline">F<sub>c</sub> = <span class="frac"><span class="num">m v<sup>2</sup></span><span class="den">r</span></span></span> الموجهة نحو المركز.</p>
+                </div>
+                <div class="control-group">
+                  <label>السرعة المماسية v <span id="circVVal">10 m/s</span></label>
+                  <input type="range" id="circV" min="4" max="20" value="10" />
+                </div>
+                <div class="control-group">
+                  <label>نصف القطر r <span id="circRVal">15 m</span></label>
+                  <input type="range" id="circR" min="5" max="25" value="15" />
+                </div>
+                <div class="control-group">
+                  <label>الكتلة m <span id="circMVal">2 kg</span></label>
+                  <input type="range" id="circM" min="1" max="10" value="2" />
+                </div>
+                <div class="readout-grid">
+                  <div class="readout"><span class="readout-label">التسارع المركزي ac</span><span class="readout-value" id="circAcVal">6.67 m/s²</span></div>
+                  <div class="readout"><span class="readout-label">القوة المركزية Fc</span><span class="readout-value" id="circFcVal">13.3 N</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="info-card life-card">
+              <h4>🛡️ تقنيات السلامة: الوسادة الهوائية وماص الصدمات</h4>
+              <div class="formula-box">
+                <span class="eq-group"><span class="vec">J</span> = <span class="vec">F</span><sub>avg</sub> &middot; &Delta;t = &Delta;<span class="vec">p</span></span>
+                <span class="eq-sep">&rArr;</span>
+                <span class="eq-group">
+                  <span class="vec">F</span><sub>avg</sub> = <span class="frac"><span class="num">&Delta;<span class="vec">p</span></span><span class="den">&Delta;t</span></span>
+                </span>
+              </div>
+              <div class="math-legend">
+                <strong>دلالات الرموز:</strong>
+                <span class="sym">J&#x20D7;</span> الدفع (N&middot;s) •
+                <span class="sym">F&#x20D7;<sub>avg</sub></span> متوسط القوة المؤثرة (N) •
+                <span class="sym">&Delta;p&#x20D7;</span> التغير في الزخم (kg&middot;m/s) •
+                <span class="sym">&Delta;t</span> زمن التصادم (s).
+              </div>
+              <p>عند التصادم يكون التغير في زخم الجسم <span class="math-inline">&Delta;p</span> محدداً، فتعمل الوسادة الهوائية ومناطق الانهيار المبرمج وماصات الصدمات على <strong>إطالة زمن التصادم <span class="math-inline">&Delta;t</span></strong> فتقل القوة المتوسطة المؤثرة في الركاب بشكل كبير!</p>
+            </div>
+          </div>
+
+          <!-- Tab 4: Life & Math -->
+          <div class="tab-content" data-tab-panel="l3-life-math">
+            <div class="content-grid-2">
+              <div class="info-card life-card">
+                <h4>🌍 تطبيقات في دولة الإمارات</h4>
+                <ul>
+                  <li><strong>مترو دبي والقطارات:</strong> التنبؤ بمسافة الكبح وحساب الزخم الكلي لعربات القطار.</li>
+                  <li><strong>برج خليفة وتصميم الأبراج:</strong> مراعاة قوى السحب والرياح على الارتفاعات الشاهقة.</li>
+                  <li><strong>القفز المظلي في دبي (Skydive Dubai):</strong> الوصول للسرعة الحدية قبل فتح المظلة وبعده.</li>
+                  <li><strong>القياس المحلي للجاذبية:</strong> تبلغ <span class="ltr">g ≈ 9.79 m/s²</span> عند خط عرض الإمارات (~24°–25° شمالاً).</li>
+                </ul>
+              </div>
+              <div class="info-card math-card">
+                <h4>📐 النماذج الرياضية</h4>
+                <div class="formula-box">
+                  <span class="eq-group">
+                    y = v<sub>0</sub>t + <span class="frac"><span class="num">1</span><span class="den">2</span></span> g t<sup>2</sup>
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">v<sup>2</sup> = v<sub>0</sub><sup>2</sup> + 2 g y</span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">y</span> الإزاحة الرأسية (m) •
+                  <span class="sym">v<sub>0</sub></span> السرعة الابتدائية (m/s) •
+                  <span class="sym">v</span> السرعة النهائية (m/s) •
+                  <span class="sym">g</span> عجلة السقوط الحر (9.79 m/s² في الإمارات) •
+                  <span class="sym">t</span> الزمن (s).
+                </div>
+                <p>معادلة الإزاحة في السقوط الحر <strong>دالة تربيعية (قطع مكافئ)</strong> بالنسبة للزمن؛ وعند رسم <span class="math-inline">y</span> مقابل <span class="math-inline">t<sup>2</sup></span> نحصل على خط مستقيم ميله يساوي <span class="math-inline"><span class="frac"><span class="num">1</span><span class="den">2</span></span> g</span>.</p>
+                <div class="formula-box">
+                  <span class="eq-group">
+                    F<sub>c</sub> = <span class="frac"><span class="num">m &middot; v<sup>2</sup></span><span class="den">r</span></span>
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">
+                    a<sub>c</sub> = <span class="frac"><span class="num">v<sup>2</sup></span><span class="den">r</span></span>
+                  </span>
+                  <span class="eq-sep">|</span>
+                  <span class="eq-group">p = m &middot; v</span>
+                </div>
+                <div class="math-legend">
+                  <strong>دلالات الرموز:</strong>
+                  <span class="sym">F<sub>c</sub></span> القوة المركزية (N) •
+                  <span class="sym">a<sub>c</sub></span> التسارع المركزي (m/s²) •
+                  <span class="sym">r</span> نصف قطر المسار الدائري (m) •
+                  <span class="sym">p</span> الزخم الخطي (kg&middot;m/s).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GLOSSARY BANK ================= -->
+    <section id="glossary" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-badge">مرجع سريع</div>
+            <h2 class="section-title">بنك تعاريف المصطلحات العلمية</h2>
+            <p class="section-subtitle">عدد المصطلحات المعروضة: <strong id="glossaryCount" style="color:var(--cyan);">—</strong> مصطلح علمي بالعربية والإنجليزية مع القوانين ووحدات النظام الدولي.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <input type="search" id="glossarySearch" placeholder="ابحث عن مصطلح علمي أو قانون (مثال: الاحتكاك، الزخم، Newton)..." />
+          <select id="glossaryFilter">
+            <option value="all">جميع الدروس</option>
+            <option value="1">الدرس 1: القوى</option>
+            <option value="2">الدرس 2: قوانين نيوتن</option>
+            <option value="3">الدرس 3: استخدام قوانين نيوتن</option>
+          </select>
+        </div>
+
+        <div id="glossaryGrid" class="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= QUESTION BANK ================= -->
+    <section id="question-bank" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-badge">تدريبات محلولة</div>
+            <h2 class="section-title">بنك الأسئلة</h2>
+            <p class="section-subtitle">عدد الأسئلة المعروضة: <strong id="qbankCount" style="color:var(--cyan);">—</strong> سؤالاً متنوعاً مع خطوات الحل العلمي الكاملة.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <input type="search" id="qbankSearch" placeholder="ابحث في نص السؤال أو رمز ناتج التعلم..." />
+          <select id="qbankLesson">
+            <option value="all">جميع الدروس</option>
+            <option value="1">الدرس 1: القوى</option>
+            <option value="2">الدرس 2: قوانين نيوتن</option>
+            <option value="3">الدرس 3: استخدام قوانين نيوتن</option>
+          </select>
+          <select id="qbankDiff">
+            <option value="all">جميع المستويات</option>
+            <option value="سهل">سهل</option>
+            <option value="متوسط">متوسط</option>
+            <option value="متقدم">متقدم</option>
+          </select>
+        </div>
+
+        <div id="qbankList" class="qbank-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= QUIZZES & CERTIFICATES ================= -->
+    <section id="quizzes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-badge">التقييم الذاتي</div>
+            <h2 class="section-title">اختبر نفسك مع شهادة إنجاز</h2>
+            <p class="section-subtitle">أدخل اسمك الكامل ثم اختر أحد الدروس الثلاثة لإجراء الاختبار (10 أسئلة) وإصدار شهادة إنجاز رقمية موثقة باسمك.</p>
+          </div>
+        </div>
+
+        <div class="quiz-box">
+          <div class="control-group no-print" style="max-width:440px;margin-bottom:1.2rem;">
+            <label for="studentNameInput">اسم الطالب (يظهر على شهادة الإنجاز)</label>
+            <input type="text" id="studentNameInput" maxlength="60" placeholder="اكتب اسمك الثلاثي هنا..." />
+          </div>
+
+          <div class="quiz-selector no-print">
+            <button type="button" class="quiz-select-card active" data-quiz-id="1">
+              <div style="font-weight:900;font-size:1.05rem;margin-bottom:0.3rem;">1- اختبار درس القوى</div>
+              <div style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0.5rem;">10 أسئلة • متجه القوة، الاحتكاك، الوزن</div>
+              <span class="chip chip-cyan quiz-status-badge">جاهز للبدء</span>
+            </button>
+            <button type="button" class="quiz-select-card" data-quiz-id="2">
+              <div style="font-weight:900;font-size:1.05rem;margin-bottom:0.3rem;">2- اختبار قوانين نيوتن</div>
+              <div style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0.5rem;">10 أسئلة • القصور، F=ma، الفعل ورد الفعل</div>
+              <span class="chip chip-cyan quiz-status-badge">جاهز للبدء</span>
+            </button>
+            <button type="button" class="quiz-select-card" data-quiz-id="3">
+              <div style="font-weight:900;font-size:1.05rem;margin-bottom:0.3rem;">3- اختبار استخدام قوانين نيوتن</div>
+              <div style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0.5rem;">10 أسئلة • السحب، السقوط الحر، الزخم</div>
+              <span class="chip chip-cyan quiz-status-badge">جاهز للبدء</span>
+            </button>
+          </div>
+
+          <div id="quizActiveArea" class="protected-area"></div>
+          <div id="quizResultArea" style="display:none;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">مدرسة المعارف الحلقة الثالثة بنين</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin:0 0 0.7rem;">
+            منصة تعليمية تفاعلية لمادة الفيزياء — الصف العاشر (دولة الإمارات العربية المتحدة) • شعارنا: <strong style="color:var(--cyan);">بالميثاق نبلغ الآفاق</strong>
+          </p>
+          <p style="margin:0.2rem 0;font-size:0.9rem;">👨‍🏫 <strong>مدرس المادة:</strong> أ. هشام غنوم</p>
+          <p style="margin:0.2rem 0;font-size:0.9rem;">🏫 <strong>مديرة المدرسة:</strong> أ. نوال جمعة</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">المصادر العلمية الأكاديمية</h3>
+          <ul class="footer-list">
+            <li>منهاج الفيزياء للصف العاشر — وزارة التربية والتعليم (الإمارات)</li>
+            <li>OpenStax — College Physics 2e (Rice University)</li>
+            <li>Halliday, Resnick &amp; Walker — Fundamentals of Physics</li>
+            <li>Serway &amp; Jewett — Physics for Scientists and Engineers</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">الأمان والإحصائيات</h3>
+          <ul class="footer-list">
+            <li>🛡️ سياسة أمان المحتوى (CSP) + تعقيم المدخلات (XSS)</li>
+            <li>🔐 رمز تحقق رقمي (SHA-256) للشهادات الصادرة</li>
+            <li>🚫 حماية ضد الإطارات الخبيثة (Anti-Framing)</li>
+            <li>👁️ إجمالي الزيارات: <strong id="footerVisitorCount" class="ltr" style="color:var(--emerald);">—</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 مدرسة المعارف الحلقة الثالثة بنين — جميع الحقوق التعليمية محفوظة.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/security.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/simulations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
