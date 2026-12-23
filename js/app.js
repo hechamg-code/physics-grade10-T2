@@ -494,7 +494,7 @@
         ctx.fillStyle = "#ffffff";
         ctx.font = "900 26px Cairo, sans-serif";
         ctx.fillText("أ. هشام غنوم", W - 260, 720);
-        ctx.fillText("أ. نوال جمعة", 260, 720);
+        ctx.fillText("أ. نوال غريب", 260, 720);
 
         // Verification code
         ctx.direction = "ltr";
