@@ -1900,3 +1900,107 @@ html[data-theme="light"] .footer-title {
     max-width: 100% !important;
   }
 }
+
+/* ================= 3D Educational Video Card ================= */
+.video-edu-card {
+  margin-top: 1.35rem;
+  padding: 1.1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(30, 41, 59, 0.58));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="light"] .video-edu-card {
+  background: linear-gradient(145deg, #f8fafc, #e2e8f0);
+  border-color: rgba(14, 116, 144, 0.28);
+}
+
+.video-edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.video-edu-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  margin-bottom: 0.45rem;
+}
+
+.video-edu-header h4 {
+  margin: 0 0 0.25rem;
+  color: var(--cyan);
+  font-size: 1.08rem;
+}
+
+.video-edu-header p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.video-edu-player-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: #0b1120;
+}
+
+.video-edu-player {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  aspect-ratio: 16 / 9;
+  background: #0b1120;
+}
+
+.video-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.chapter-btn {
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(15, 23, 42, 0.65);
+  color: #e2e8f0;
+  border-radius: 999px;
+  padding: 0.38rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+html[data-theme="light"] .chapter-btn {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.chapter-btn:hover {
+  border-color: var(--cyan);
+  transform: translateY(-1px);
+}
+
+.chapter-btn.active {
+  background: rgba(16, 185, 129, 0.22);
+  border-color: #10b981;
+  color: #6ee7b7;
+}
+
+html[data-theme="light"] .chapter-btn.active {
+  color: #065f46;
+}

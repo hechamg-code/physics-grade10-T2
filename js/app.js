@@ -530,12 +530,48 @@
   }
 
   /* -------------------------------------------------------------------
+     Educational 3D Video Chapter Jump Controls
+     ------------------------------------------------------------------- */
+  function initVideoChapters() {
+    const video = document.getElementById("resultantForceVideo");
+    const buttons = document.querySelectorAll("[data-video-jump]");
+    if (!video || !buttons.length) return;
+
+    const setActive = (btn) => {
+      buttons.forEach((b) => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sec = parseFloat(btn.getAttribute("data-video-jump") || "0");
+        if (!Number.isFinite(sec)) return;
+        video.currentTime = sec;
+        const p = video.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+        setActive(btn);
+      });
+    });
+
+    video.addEventListener("timeupdate", () => {
+      const t = video.currentTime;
+      let current = buttons[0];
+      buttons.forEach((btn) => {
+        const sec = parseFloat(btn.getAttribute("data-video-jump") || "0");
+        if (t >= sec - 0.2) current = btn;
+      });
+      setActive(current);
+    });
+  }
+
+  /* -------------------------------------------------------------------
      Initialize All Modules
      ------------------------------------------------------------------- */
   document.addEventListener("DOMContentLoaded", () => {
     initTheme();
     initVisitorCounter();
     initTabs();
+    initVideoChapters();
     initGlossary();
     initQuestionBank();
     initQuizzes();
