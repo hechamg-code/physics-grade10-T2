@@ -14,7 +14,7 @@ window.PHYSICS_DATA = {
     schoolEn: "Al Ma'arif Boys School Cycle 3",
     slogan: "بالميثاق نبلغ الآفاق",
     teacher: "أ. هشام غنوم",
-    principal: "أ. نوال جمعة",
+    principal: "أ. نوال غريب",
     grade: "الصف العاشر — الفيزياء",
     bigIdea: "يمكن استخدام قوانين نيوتن للحركة لوصف العلاقة بين القوة والكتلة والتسارع، والتنبؤ بحركة الأجسام والتصادمات.",
     uaeGravity: 9.79
